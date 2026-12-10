@@ -29,8 +29,12 @@ Get the latest version from **[Releases](../../releases/latest)** and pick the f
 | Debian, Ubuntu, Mint or Pop!_OS | `mosaic-desk_<version>_amd64.deb` |
 
 Not sure which Mac you have? Open the Apple menu and choose **About This Mac**. If it says **Chip** followed by Apple M1, M2, M3 or later, use the arm64 file. If it says **Processor** and mentions Intel, use the x64 one.
+## Join the testers
 
+Found a bug or have an idea? Come and tell us on the **[Mosaic Discord](https://discord.gg/QDqZAgAvj)**. It's where new versions are announced, bugs get reported and ideas get talked through.
 ## Opening it for the first time
+
+
 
 Mosaic isn't signed with a paid Apple or Microsoft developer certificate yet, so your computer asks you to confirm the first time you open it. You only do this once.
 
